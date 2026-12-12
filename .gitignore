@@ -1,0 +1,19 @@
+# 编译产物
+dist/
+*.exe
+*.pdb
+
+# Visual Studio / 临时文件
+.vs/
+bin/
+obj/
+*.user
+*.suo
+
+# 系统文件
+Thumbs.db
+desktop.ini
+.DS_Store
+
+# 临时工具目录
+.tools/
