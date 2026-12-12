@@ -7,6 +7,14 @@
 
 单文件 32 KB，不需要安装，不依赖 .NET 之外的任何运行库。
 
+## 下载
+
+不用编译，直接下现成的：
+
+**[⬇ GitHubBrowserHelper_v1.0.0.exe](https://github.com/chenchuck1112/github-helper/releases/latest/download/GitHubBrowserHelper_v1.0.0.exe)**（32 KB）
+
+需要 Windows 7 及以上，系统自带的 .NET Framework 4.x 就够，不用装任何东西。
+
 ## 界面
 
 ![界面截图](assets/screenshot.png)
